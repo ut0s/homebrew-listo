@@ -1,9 +1,9 @@
 class Listo < Formula
   desc "Local todo.txt web UI, REST API, and MCP server"
   homepage "https://github.com/ut0s/homebrew-listo"
-  url "https://github.com/ut0s/homebrew-listo/releases/download/v0.2.43/listo-v0.2.43.tar.gz"
-  version "0.2.43"
-  sha256 "d23c6ca49b67e2e116ed772e96eedc41c9c03fc73ec50b93a21a3d758eee217b"
+  url "https://github.com/ut0s/homebrew-listo/releases/download/v0.2.44/listo-v0.2.44.tar.gz"
+  version "0.2.44"
+  sha256 "e2afd8adfaea0548804b7a34f1cde5808be9dd45ecf5966102ffefad51b260fb"
   license :cannot_represent
 
   depends_on "node"
